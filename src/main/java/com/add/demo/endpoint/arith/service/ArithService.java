@@ -13,28 +13,28 @@ public class ArithService {
         return true;
     }
 
-    public int add(int a,int b){
+    public int add(Integer a,Integer b){
         if (validate(a,b) == true) {
             return a+b;
         }
         throw new IllegalArgumentException("a and b must positive");
     }
 
-    public int subtract(int a,int b){
+    public int subtract(Integer a,Integer b){
         if (validate(a,b) == true) {
             return a-b;
         }
         throw new IllegalArgumentException("a and b must positive");
     }
 
-    public int multiply(int a,int b){
+    public int multiply(Integer a,Integer b){
         if (validate(a,b) == true) {
             return a*b;
         }
         throw new IllegalArgumentException("a and b must positive");
     }
 
-    public int divide(int a,int b){
+    public int divide(Integer a,Integer b){
         if (validate(a,b) == true) {
             return a/b;
         }

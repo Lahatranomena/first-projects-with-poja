@@ -15,10 +15,18 @@ public class ArithTest {
     }
 
     @Test
-    void addThrows() {
+    void addThrowsIllegalArgumentException() {
         ArithService arithService = new ArithService();
         assertThrows(IllegalArgumentException.class, () -> {
             arithService.divide(-2, 2);
+        });
+    }
+
+    @Test
+    void addNullParameter() {
+        ArithService arithService = new ArithService();
+        assertThrows(IllegalArgumentException.class, () -> {
+            arithService.add(null, 2);
         });
     }
 

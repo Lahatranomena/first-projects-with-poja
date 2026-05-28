@@ -11,7 +11,7 @@ public class ArithTest {
     @Test
     void add() {
         ArithService arithService = new ArithService();
-        assertEquals(4, arithService.add(2,2));
+        assertEquals(4, arithService.add(2, 2));
     }
 
     @Test
@@ -33,18 +33,18 @@ public class ArithTest {
     @Test
     void subtract() {
         ArithService arithService = new ArithService();
-        assertEquals(4, arithService.subtract(6,2));
+        assertEquals(4, arithService.subtract(6, 2));
     }
 
     @Test
     void multiply() {
         ArithService arithService = new ArithService();
-        assertEquals(12, arithService.multiply(6,2));
+        assertEquals(12, arithService.multiply(6, 2));
     }
 
     @Test
     void divide() {
         ArithService arithService = new ArithService();
-        assertEquals(3, arithService.divide(6,2));
+        assertEquals(3, arithService.divide(6, 2));
     }
 }
